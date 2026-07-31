@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Medi AI | Symptom Checker</title>
+
+<link rel="stylesheet" href="assets/css/style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+</head>
+
+<body>
+
+<div class="symptom-container">
+
+<div class="symptom-card">
+
+<h1>
+<i class="fa-solid fa-stethoscope"></i>
+AI Symptom Checker
+</h1>
+
+<p>
+Describe your symptoms below and Medi AI will provide possible health insights.
+</p>
+
+<form id="symptomForm">
+
+<input
+type="text"
+id="patientName"
+placeholder="Patient Name"
+required>
+
+<input
+type="number"
+id="age"
+placeholder="Age"
+required>
+
+<select id="gender">
+
+<option>Male</option>
+
+<option>Female</option>
+
+<option>Other</option>
+
+</select>
+
+<textarea
+id="symptoms"
+placeholder="Describe your symptoms..."
+required></textarea>
+
+<button class="btn">
+
+Analyze Symptoms
+
+</button>
+
+</form>
+
+<div id="resultBox" class="result-box">
+
+<h2>AI Analysis</h2>
+
+<p id="resultText">
+
+Waiting for input...
+
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+<script src="assets/js/symptom.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Medi AI | Video Consultation</title>
+
+<link rel="stylesheet" href="assets/css/style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+</head>
+
+<body>
+
+<div class="video-page">
+
+    <!-- Left Side -->
+
+    <div class="video-area">
+
+        <div class="video-box">
+
+            <img src="https://placehold.co/900x500?text=Doctor+Video" alt="Doctor">
+
+            <div class="video-label">
+
+                Dr. Emily Johnson
+
+            </div>
+
+        </div>
+
+        <div class="video-controls">
+
+            <button id="micBtn" class="circle-btn">
+                <i class="fa-solid fa-microphone"></i>
+            </button>
+
+            <button id="cameraBtn" class="circle-btn">
+                <i class="fa-solid fa-video"></i>
+            </button>
+
+            <button id="screenBtn" class="circle-btn">
+                <i class="fa-solid fa-display"></i>
+            </button>
+
+            <button id="endCall" class="circle-btn end">
+                <i class="fa-solid fa-phone-slash"></i>
+            </button>
+
+        </div>
+
+    </div>
+
+    <!-- Right Panel -->
+
+    <aside class="consult-sidebar">
+
+        <h2>Consultation</h2>
+
+        <div class="doctor-card-mini">
+
+            <h3>Doctor</h3>
+
+            <p>Dr. Emily Johnson</p>
+
+            <p>Cardiologist</p>
+
+        </div>
+
+        <div class="doctor-card-mini">
+
+            <h3>Patient</h3>
+
+            <p>Sarah Johnson</p>
+
+            <p>28 Years</p>
+
+        </div>
+
+        <div class="timer">
+
+            <h3>Session Time</h3>
+
+            <h1 id="timer">
+
+                00:00
+
+            </h1>
+
+        </div>
+
+        <textarea
+        placeholder="Doctor Notes..."></textarea>
+
+        <button class="btn">
+
+            Save Notes
+
+        </button>
+
+    </aside>
+
+</div>
+
+<script src="assets/js/video.js"></script>
+
+</body>
+
+</html>

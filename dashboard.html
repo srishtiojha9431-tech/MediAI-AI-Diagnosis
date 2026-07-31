@@ -1,0 +1,586 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Medi AI Dashboard</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+<link rel="stylesheet" href="assets/css/style.css">
+
+<link rel="stylesheet" href="assets/css/dashboard.css">
+
+</head>
+
+
+<body>
+
+
+<!-- TOP QUICK LINKS -->
+
+<div class="quick-links">
+
+<a href="ai-symptom-checker.html" class="btn">
+AI Symptom Checker
+</a>
+
+<a href="medical-report.html" class="btn">
+Medical Report
+</a>
+
+<a href="video-consultation.html" class="btn">
+Start Consultation
+</a>
+
+<a href="profile.html" class="btn">
+My Profile
+</a>
+
+<a href="settings.html" class="btn">
+Settings
+</a>
+
+<a href="pricing.html" class="btn">
+Pricing
+</a>
+
+<a href="contact.html" class="btn">
+Contact Us
+</a>
+
+<a href="faq.html" class="btn">
+FAQ
+</a>
+
+<a href="privacy.html" class="btn">
+Privacy Policy
+</a>
+
+<a href="terms.html" class="btn">
+Terms & Conditions
+</a>
+
+</div>
+
+
+
+
+<div class="dashboard">
+
+
+<!-- SIDEBAR -->
+
+<aside class="dashboard-sidebar">
+
+
+<h2>
+<i class="fa-solid fa-heart-pulse"></i>
+Medi AI
+</h2>
+
+
+
+<ul>
+
+
+<li>
+<a href="dashboard.html">
+<i class="fa-solid fa-house"></i>
+Dashboard
+</a>
+</li>
+
+
+
+<li>
+<a href="file:///C:/Users/sharm/Desktop/COLLEGE/medi-ai/ai-consultation.html">
+<i class="fa-solid fa-robot"></i>
+AI Assistant
+</a>
+</li>
+
+
+
+
+<li>
+<a href="ai-symptom-checker.html">
+
+<i class="fa-solid fa-heart-pulse"></i>
+
+Symptom Checker
+
+</a>
+</li>
+
+<li>
+<a href="file:///C:/Users/sharm/Desktop/COLLEGE/medi-ai/video-consultation.html">
+
+<i class="fa-solid fa-heart-pulse"></i>
+
+Vedio Consultant
+
+</a>
+</li>
+
+
+
+
+<li>
+<a href="medical-report.html">
+
+<i class="fa-solid fa-file-medical"></i>
+
+Reports
+
+</a>
+</li>
+
+
+<li>
+<a href="settings.html">
+
+<i class="fa-solid fa-gear"></i>
+
+Settings
+
+</a>
+</li>
+
+
+</ul>
+
+
+</aside>
+
+
+
+
+
+
+<!-- MAIN CONTENT -->
+
+
+<main class="dashboard-content">
+
+
+
+<header class="dashboard-header">
+
+
+<h1>
+Healthcare Dashboard
+</h1>
+
+
+<a href="ai-symptom-checker.html" class="btn">
+
+Start New Assessment
+
+</a>
+
+
+</header>
+
+
+
+
+
+<!-- DASHBOARD CARDS -->
+
+
+<section class="dashboard-cards">
+
+
+<div class="overview-card">
+
+<i class="fa-solid fa-user"></i>
+
+<h3>
+Patients
+</h3>
+
+<h2>
+2,154
+</h2>
+
+</div>
+
+
+
+
+<div class="overview-card">
+
+<i class="fa-solid fa-heart-pulse"></i>
+
+<h3>
+Assessments
+</h3>
+
+<h2>
+12,410
+</h2>
+
+</div>
+
+
+
+
+<div class="overview-card">
+
+<i class="fa-solid fa-robot"></i>
+
+<h3>
+AI Reports
+</h3>
+
+<h2>
+8,942
+</h2>
+
+</div>
+
+
+
+
+<div class="overview-card">
+
+<i class="fa-solid fa-chart-line"></i>
+
+<h3>
+Accuracy
+</h3>
+
+<h2>
+98%
+</h2>
+
+</div>
+
+
+
+</section>
+
+
+
+
+
+
+<!-- PATIENT INFORMATION -->
+
+
+<section class="patient-card">
+
+
+<h2>
+Patient Information
+</h2>
+
+
+<div class="patient-grid">
+
+
+<input type="text" placeholder="Full Name">
+
+
+<input type="number" placeholder="Age">
+
+
+<select>
+
+<option>
+Gender
+</option>
+
+<option>
+Male
+</option>
+
+<option>
+Female
+</option>
+
+<option>
+Other
+</option>
+
+</select>
+
+
+
+<input type="number" placeholder="Weight (kg)">
+
+
+<input type="number" placeholder="Height (cm)">
+
+
+<input type="text" placeholder="Blood Pressure">
+
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+
+<!-- SYMPTOMS -->
+
+
+<section class="symptoms">
+
+
+<h2>
+Describe Symptoms
+</h2>
+
+
+
+<textarea 
+placeholder="Describe symptoms, medications, allergies and medical history...">
+</textarea>
+
+
+
+<button class="btn">
+
+Analyze Symptoms
+
+</button>
+
+
+
+</section>
+
+
+
+
+
+
+<!-- AI RESULT -->
+
+
+<section class="result-card">
+
+
+<h2>
+AI Assessment
+</h2>
+
+
+
+<div class="risk">
+
+
+<h3>
+Risk Level
+</h3>
+
+
+<div class="risk-bar">
+
+<div class="risk-fill"></div>
+
+</div>
+
+
+
+<p>
+Medium Risk
+</p>
+
+
+</div>
+
+
+
+
+
+<div class="recommendation">
+
+
+<h3>
+Recommendations
+</h3>
+
+
+<ul>
+
+<li>
+Stay hydrated
+</li>
+
+
+<li>
+Monitor body temperature
+</li>
+
+
+<li>
+Consult healthcare professional if symptoms worsen
+</li>
+
+
+</ul>
+
+
+</div>
+
+
+
+</section>
+
+
+
+
+
+
+
+<!-- REPORTS -->
+
+
+<section class="reports">
+
+
+<h2>
+Recent Reports
+</h2>
+
+
+
+<table>
+
+
+<thead>
+
+<tr>
+
+<th>
+Date
+</th>
+
+<th>
+Patient
+</th>
+
+<th>
+Status
+</th>
+
+<th>
+Action
+</th>
+
+</tr>
+
+</thead>
+
+
+
+
+<tbody>
+
+
+<tr>
+
+<td>
+12 Jul 2026
+</td>
+
+<td>
+Sarah Johnson
+</td>
+
+<td>
+Completed
+</td>
+
+<td>
+
+<button class="btn">
+PDF
+</button>
+
+</td>
+
+
+</tr>
+
+
+
+
+<tr>
+
+<td>
+11 Jul 2026
+</td>
+
+<td>
+Michael Smith
+</td>
+
+<td>
+Completed
+</td>
+
+<td>
+
+<button class="btn">
+PDF
+</button>
+
+</td>
+
+
+</tr>
+
+
+
+</tbody>
+
+
+</table>
+
+
+</section>
+
+
+
+
+</main>
+
+
+</div>
+
+
+
+
+
+<!-- LOADER -->
+
+<div id="page-loader">
+
+<div class="spinner"></div>
+
+</div>
+
+
+
+
+
+<script src="assets/js/script.js"></script>
+
+
+</body>
+
+</html>

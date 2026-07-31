@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Consultation | Medi AI</title>
+
+    <link rel="stylesheet" href="assets/css/style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+
+<section class="ai-health-page">
+
+    <div class="page-header">
+        <div>
+            <h1><i class="fa-solid fa-robot"></i> AI Health Consultation</h1>
+            <p>Describe your symptoms and receive AI recommendations.</p>
+        </div>
+
+        <button class="btn">
+            <i class="fa-solid fa-location-dot"></i>
+            Find Nearby Hospital
+        </button>
+    </div>
+
+    <div class="ai-grid">
+
+        <!-- AI Consultation -->
+
+        <div class="analysis-card">
+
+            <h2>Health Assessment</h2>
+
+            <form>
+
+                <input type="text" placeholder="Full Name" required>
+
+                <input type="number" placeholder="Age" required>
+
+                <select required>
+                    <option>Select Gender</option>
+                    <option>Male</option>
+                    <option>Female</option>
+                    <option>Other</option>
+                </select>
+
+                <textarea placeholder="Describe your symptoms..." required></textarea>
+
+                <button class="ai-btn">
+                    <i class="fa-solid fa-brain"></i>
+                    Analyze Symptoms
+                </button>
+
+            </form>
+
+            <div class="result-box">
+
+                <h3>AI Assessment</h3>
+
+                <p>
+                    Based on the entered symptoms, you may have a mild respiratory infection.
+                    Stay hydrated, rest well, and monitor your temperature.
+                </p>
+
+                <span class="risk medium">Medium Risk</span>
+
+            </div>
+
+        </div>
+
+        <!-- Recommendations -->
+
+        <div class="recommendation-card">
+
+            <h2>Recommended Specialist</h2>
+
+            <div class="specialist-card">
+
+                <h3>General Physician</h3>
+
+                <p>
+                    Recommended because your symptoms indicate a common medical condition.
+                </p>
+
+            </div>
+
+            <h2 style="margin-top:30px;">Nearby Hospitals</h2>
+
+            <div class="hospital-card">
+
+                <h3>City Care Hospital</h3>
+
+                <p><i class="fa-solid fa-location-dot"></i>2.5 km away</p>
+
+                <p><i class="fa-solid fa-phone"></i>+91 9876543210</p>
+
+            </div>
+
+            <div class="hospital-card">
+
+                <h3>Apollo Health Center</h3>
+
+                <p><i class="fa-solid fa-location-dot"></i>4.1 km away</p>
+
+                <p><i class="fa-solid fa-phone"></i>+91 9988776655</p>
+
+            </div>
+
+            <div class="hospital-card">
+
+                <h3>Sunrise Multispeciality Hospital</h3>
+
+                <p><i class="fa-solid fa-location-dot"></i>6.3 km away</p>
+
+                <p><i class="fa-solid fa-phone"></i>+91 9123456780</p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<script src="assets/js/script.js"></script>
+
+</body>
+</html>
